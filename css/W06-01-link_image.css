@@ -252,11 +252,11 @@ body {
 }
 
 /* ========== right-content ==========*/
-.right-sidebar {
+/* .right-sidebar {
   border: 1px solid rgb(0, 0, 0);
   padding: 15px;
   margin: 15px;
-}
+} */
 
 /*==========
   Tip-Box
@@ -264,15 +264,13 @@ body {
 .tip-box {
   background-color: #f4f9ff;
   border: 1px solid #dbeafe;
-  border-radius: 14px;
-  padding: 18px 28px;
-  margin: 18px 22px 20px ;
-  
-  display: grid;
+  border-radius: 12px;
+  padding: 24px 30px;
+
+  margin: 0px 40px 40px 40px; 
+  display: flex;
   align-items: center;
-  gap: 22px;
-  grid-template-columns: 90px 1fr 17px;
-  
+  gap: 20px;
   box-shadow: 0 4px 12px rgba(46, 76, 228, 0.05);
 }
 
@@ -608,4 +606,60 @@ figcaption {
   font-size: 14px;
   color: rgba(3, 3, 3, 0.75);
   font-weight: 500;
+}
+
+
+
+/* =========================
+         Responsive         
+========================== */
+
+@media (max-width: 1200px) {
+
+  .main-layout {
+
+  grid-template-columns: 1fr;
+
+  }
+
+  .right-sidebar {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: 24px;
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .right-sidebar {
+
+    grid-template-columns: 1fr;
+
+  }
+
+  .site-header {
+
+    background: linear-gradient(90deg, rgb(228, 46, 46), rgb(240, 172, 116));
+
+    flex-direction: column;
+
+  }
+
+  .nav-list {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .tip-icons-right {
+    display: none;
+  }
+
+  .tip-box {
+
+    grid-template-columns: 90px 1fr;
+
+  }
+
 }
