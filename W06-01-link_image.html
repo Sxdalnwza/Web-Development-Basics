@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Link and Image</title>
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- External CSS -->
+    <link rel="stylesheet" href="css/W06-01-link_image.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="site-header">
+            <!-- brand -->
+            <div class="brand">
+                <div class="brand-icon">🎓</div>
+                <div class="brand-text">
+                    <h2>เรียนรู้เว็บเบื้องต้น</h2>
+                    <p>Web Development Basics</p>
+                </div>
+            </div>
+
+            <!-- main-nav -->
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="">🏡Home</a></li>
+                    <li><a href="">📍Heading</a></li>
+                    <li><a href="">🗒️Formatting</a></li>
+                    <li><a href="">🔗Link and Image</a></li>
+                    <li><a href="">📒Practice</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main class="main-layout">
+            <section class="left-content">
+                <!-- Hero section -->
+                <section class="hero">
+                    <div class="hero-text">
+                        <h1>แบบฝึกปฏิบัติ: HTML Link และ Image</h1>
+                        <p>
+                            เรียนรู้การสร้างลิงก์และการแทรกรูปภาพด้วยแท็ก HTML
+                            พร้อมตัวอย่างและการตกแต่งด้วย CSS
+                        </p>
+                    </div>
+                    <div class="hero-photo">
+                        <img src="images/Development.jpg" alt="นักพัฒนาซอฟแวร์">
+                    </div>
+                </section>
+
+                <!-- Link Example -->
+                <article class="card">
+                    <div class="card-header-title">
+                        <span>🔗</span>
+                        <h2>ตัวอย่างลิงค์ (Link Example)</h2>
+                    </div>
+                    <div class="card-body-grid">
+                        <!-- กล่องด้านซ้าย -->
+                        <div class="result-panel">
+                            <div class="result-panel-title">ผลลัพธ์</div>
+                            <div class="result-panel-body">
+                                <a href="">ไปยังเว็บไชต์มหาวิทยาลัย</a>
+                                <a href="">เปิด Google ในแท็บใหม่</a>
+
+                                <div style="display: flex; gap: 10px;">
+                                    <span class="mail-icon">✉️</span>
+                                    <a href="">ส่งอีเมลถึงผู้สอน</a>
+                                </div>
+
+                                <a href="index.html" class="back-botton">← กลับไปหน้าแรก</a>
+                            </div>
+                        </div>
+
+                        <!-- กล่องด้านขวา -->
+                        <div class="code-panel">
+                            <div class="result-panel-title">โค้ด HTML</div>
+                            <div class="code-panel-body">
+                                <ol class="code-list">
+                                    <li>
+                                        <span class="tag">&lt;a</span>
+                                        <span class="attr">href</span>
+                                        =
+                                        <span class="value">"https://www.npru.ac.th"</span>
+                                        <span class="tag">&gt;</span>
+                                        เว็บไซต์มหาวิทยาลัย
+                                        <span class="tag">&lt;/a&gt;</span>
+                                    </li>
+                                    <li>
+                                        <span class="tag">&lt;a</span>
+                                        <span class="attr">href</span>
+                                        =
+                                        <span class="value">"https://www.google.com"</span>
+                                        <span class="attr">target</span>
+                                        =
+                                        <span class="value">"_blank"</span>
+                                        <span class="tag">&gt;</span>
+                                        เปิด Google ในแท็บใหม่
+                                        <span class="tag">&lt;/a&gt;</span>
+                                    </li>
+                                    <li>
+                                        <span class="tag">&lt;a</span> <span class="attr">href</span>=<span
+                                            class="value">"mailto:teacher@example.com"</span><span
+                                            class="tag">&gt;</span>ส่งอีเมล<span class="tag">&lt;/a&gt;</span>
+                                    </li>
+                                    <li>
+                                        <span class="tag">&lt;a</span> <span class="attr">href</span>=<span
+                                            class="value">"index.html"</span><span
+                                            class="tag">&gt;</span>กลับหน้าแรก<span class="tag">&lt;/a&gt;</span>
+                                    </li>
+                                </ol>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Image Example -->
+                <article class="card">
+                    <div class="card-header-title">
+                        <span>🖼️</span>
+                        <h2>ตัวอย่างรูป (Image Example)</h2>
+                    </div>
+                    <div class="card-body-grid">
+                        <!-- กล่องด้านซ้าย -->
+                        <div class="result-panel">
+                            <div class="result-panel-title">ผลลัพธ์</div>
+                            <div class="result-panel-body-3g">
+                                <figure>
+                                    <img src="https://www2.npru.ac.th/admin/file_images/20251120134920_33a1eaee1297b4c65ede7f2c915b0663.png"
+                                        alt="" width="100">
+                                    <figcaption>Logoมหาวิทยาลัย</figcaption>
+                                </figure>
+                                <figure>
+                                    <img src="https://pgm.npru.ac.th/se/data/images/%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%8A%E0%B9%88%E0%B8%A7%E0%B8%A213.jpg"
+                                        alt="" width="140">
+                                    <figcaption>ภาพนักศึกษา</figcaption>
+                                </figure>
+                                <figure>
+                                    <img src="https://pws.npru.ac.th/suphitcha/data/images/se%281%29.png" alt=""
+                                        width="140">
+                                    <figcaption>Logo สาขาSE</figcaption>
+                                </figure>
+                            </div>
+                        </div>
+
+                        <!-- กล่องด้านขวา -->
+                        <div class="code-panel">
+                            <div class="result-panel-title">โค้ดhtml</div>
+                            <div class="code-panel-body">
+                                <ol class="code-list">
+                                    <li>
+                                        <span class="tag">&lt;img</span>
+                                        <span class="attr">src</span>
+                                        =
+                                        <span class="value">"images/campus.jpg"</span>
+                                        <span class="attr">alt</span>
+                                        =
+                                        <span class="value">"ภาพมหาวิทยาลัย"</span>
+                                        <span class="attr">width</span>
+                                        =
+                                        <span class="value">"220"</span>
+                                        <span class="tag">&gt;</span>
+                                    </li>
+                                    <li>
+                                        <span class="tag">&lt;img</span>
+                                        <span class="attr">src</span>
+                                        =
+                                        <span class="value">"images/student.jpg"</span>
+                                        <span class="attr">alt</span>
+                                        =
+                                        <span class="value">"นักศึกษากำลังเรียน"</span>
+                                        <span class="attr">width</span>
+                                        =
+                                        <span class="value">"180"</span>
+                                        <span class="tag">&gt;</span>
+                                    </li>
+                                    <li>
+                                        <span class="tag">&lt;img</span>
+                                        <span class="attr">src</span>
+                                        =
+                                        <span class="value">"images/logo.png"</span>
+                                        <span class="attr">alt</span>
+                                        =
+                                        <span class="value">"โลโก้วิชา"</span>
+                                        <span class="attr">height</span>
+                                        =
+                                        <span class="value">"80"</span>
+                                        <span class="tag">&gt;</span>
+                                    </li>
+                                </ol>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+            </section>
+
+            <section class="right-sidebar">
+                <div class="objective-card">
+                    <div class="objective-header">
+                        <span>🎯</span>
+                        <h3>จุดประสงค์การเรียนรู้</h3>
+                    </div>
+                    <ul class="objective-list">
+                        <li>
+                            <span class="number">1</span>
+                            <p>อธิบายการใช้งานแท็ก &lt;a&gt; เพื่อสร้างลิงก์ไปยังหน้าเว็บหรือแหล่งต่าง ๆ</p>
+                        </li>
+                        <li>
+                            <span class="number">2</span>
+                            <p>แทรกรูปภาพด้วยแท็ก &lt;img&gt; พร้อมกำหนดคุณสมบัติพื้นฐาน</p>
+                        </li>
+                        <li>
+                            <span class="number">3</span>
+                            <p>ตกแต่งลิงก์และรูปภาพด้วย CSS เพื่อความสวยงามและน่าใช้งาน</p>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- แท็กที่ใช้บ่อย -->
+                <div class="sidebar-card">
+                    <div class="sidebar-header">
+                        <span>🏷️</span>
+                        <h3>แท็กที่ใช้บ่อย</h3>
+                    </div>
+                    <div class="tag-grid">
+                        <span class="tag-badge t-blue">&lt;a&gt;</span>
+                        <span class="tag-badge t-cyan">href</span>
+                        <span class="tag-badge t-green">target</span>
+                        <span class="tag-badge t-orange">&lt;img&gt;</span>
+                        <span class="tag-badge t-purple">src</span>
+                        <span class="tag-badge t-pink">alt</span>
+                        <span class="tag-badge t-mint">width</span>
+                        <span class="tag-badge t-yellow">height</span>
+                    </div>
+                </div>
+
+                <!-- กิจกรรมฝึกปฏิบัติ -->
+                <div class="sidebar-card">
+                    <div class="sidebar-header">
+                        <span>📋</span>
+                        <h3>กิจกรรมฝึกปฏิบัติ</h3>
+                    </div>
+                    <ul class="activity-list">
+                        <li><span class="circle c-blue">1</span>
+                            <p>สร้างลิงก์อย่างน้อย 3 แบบ</p>
+                        </li>
+                        <li><span class="circle c-green">2</span>
+                            <p>แทรกรูปภาพอย่างน้อย 2 รูป</p>
+                        </li>
+                        <li><span class="circle c-orange">3</span>
+                            <p>ใส่ alt ให้กับรูปภาพทุกภาพ</p>
+                        </li>
+                        <li><span class="circle c-purple">4</span>
+                            <p>ใส่ CSS เปลี่ยนสีลิงก์เมื่อ hover</p>
+                        </li>
+                        <li><span class="circle c-pink">5</span>
+                            <p>ตกแต่งรูปภาพด้วย border-radius หรือ box-shadow</p>
+                        </li>
+                        <li><span class="circle c-teal">6</span>
+                            <p>บันทึกไฟล์ชื่อ "link-image.html"</p>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- สิ่งที่ต้องส่ง -->
+                <div class="submit-card">
+                    <div class="submit-icon">✈️</div>
+                    <div class="submit-text">
+                        <h3>สิ่งที่ต้องส่ง</h3>
+                        <p>ส่งไฟล์ HTML พร้อมไฟล์และรูปภาพ</p>
+                    </div>
+                </div>
+
+            </section>
+
+        </main>
+
+        <!-- Tip Box -->
+        <footer class="tip-box">
+            <div class="tip-icon-left">
+                <div class="info-circle">i</div>
+            </div>
+
+            <div class="tip-content">
+                <h2 class="tip-title">เกร็ดความรู้</h2>
+                <p class="tip-text">
+                    แท็ก <span class="t-red">&lt;a&gt;</span> ใช้สำหรับสร้างลิงก์ (Hyperlink)
+                    เพื่อเชื่อมโยงไปยังหน้าเว็บ ไฟล์
+                    หรือที่อยู่อีเมลต่าง ๆ โดยใช้แอตทริบิวต์ <span class="t-red">href</span> ระบุปลายทางของลิงก์ แท็ก
+                    <span class="t-red">&lt;img&gt;</span> ใช้สำหรับแทรกรูปภาพ โดยใช้แอตทริบิวต์ <span
+                        class="t-red">src</span>
+                    ระบุแหล่งที่อยู่ของไฟล์รูปภาพ และ <span class="t-red">alt</span> ระบุข้อความอธิบายรูปภาพ
+                    ซึ่งสำคัญต่อการเข้าถึงได้ (Accessibility) และช่วยแสดงข้อความเมื่อไม่สามารถโหลดรูปได้ • CSS
+                    สามารถใช้ตกแต่งลิงก์ด้วย <span class="t-red">link color</span>, เอฟเฟกต์เมื่อ <span
+                        class="t-red">hover</span>, ขนาดของรูปภาพ, ขอบ (<span class="t-red">border</span>), มุมโค้ง
+                    (<span class="t-red">border-radius</span>) และเงา (<span class="t-red">box-shadow</span>)
+                    เพื่อให้หน้าเว็บสวยงามและน่าใช้งานมากยิ่งขึ้น
+                </p>
+            </div>
+
+            <div class="tip-icons-right">
+                <span class="emoji">💡</span>
+                <span class="emoji">📚</span>
+            </div>
+        </footer>
+
+    </div>
+
+</body>
+
+</html>

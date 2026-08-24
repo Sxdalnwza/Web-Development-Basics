@@ -1,0 +1,611 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Kanit", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #ebf4f6;
+  color: gray;
+
+  line-height: 1.6;
+}
+
+.container {
+  /* border: 1px solid red;
+  padding: 15px;
+  margin: 15px; */
+}
+
+/*========== 
+   Header 
+==========*/
+.site-header {
+  /* border: 1px solid rgb(0, 89, 255);
+  padding: 15px;
+  margin: 15px; */
+
+  background: linear-gradient(90deg, rgb(46, 76, 228), rgb(116, 166, 240));
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 20px;
+}
+
+.brand {
+  /* border: 1px solid rgb(166, 0, 255);
+  padding: 15px;
+  margin: 15px; */
+
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color: white;
+}
+
+.brand-icon {
+  background-color: rgb(183, 227, 255);
+  width: 80px;
+  height: 80px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 50%;
+  border: 5px solid rgb(7, 117, 235);
+
+  font-size: 35px;
+}
+
+.brand-text h2 {
+  font-size: 26px;
+}
+.brand-text p {
+  font-size: 14px;
+  opacity: 0.75;
+}
+
+.main-nav {
+  /* border: 1px solid rgb(166, 0, 255);
+  padding: 15px;
+  margin: 15px; */
+}
+
+.nav-list {
+  list-style-type: none;
+
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.nav-list a {
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+
+  padding: 12px 16px;
+  border-radius: 8px;
+  transition: all 0.4s;
+}
+
+.nav-list a:hover {
+  background-color: rgba(254, 254, 254, 0.596);
+}
+
+/*==========
+ Main-Layout
+ ==========*/
+.main-layout {
+  /* border: 1px solid rgb(0, 42, 255);
+  padding: 15px;
+  margin: 15px; */
+
+  padding: 30px 40px;
+  display: grid;
+  grid-template-columns: 2.2fr 1fr;
+  gap: 30px;
+  align-items: start;
+}
+
+/* ========== left-content ==========*/
+.left-content {
+  /* border: 1px solid rgb(0, 0, 0);
+  padding: 15px;
+  margin: 15px; */
+
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* hero */
+.hero {
+  border: 1px solid rgb(0, 0, 0);
+  padding: 15px;
+  margin: 15px;
+}
+
+/* ========link example======== */
+.card {
+  background-color: white;
+  border-radius: 12px;
+  padding: 24px 36px;
+  box-shadow: 0 4px 12px rgba(93, 93, 93, 0.665);
+}
+
+.card-header-title {
+  /* background-color: rgb(11, 15, 231); */
+
+  display: flex;
+  gap: 10px;
+  color: rgba(3, 3, 3, 0.814);
+
+  align-items: center;
+}
+
+.card-body-grid {
+  /* background-color: rgb(240, 237, 236); */
+  display: grid;
+  grid-template-columns: 0.75fr 1.25fr;
+  gap: 12px;
+}
+
+/* panel ด้านซ้าย */
+.result-panel {
+  border: 1px solid rgba(46, 76, 228, 0.2);
+  color: rgba(3, 3, 3, 0.814);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.result-panel-title {
+  background-color: #f0f4f8;
+  color: rgb(34, 75, 175);
+  padding: 8px 15px;
+  font-weight: 500;
+  border-bottom: 1px solid rgba(46, 76, 228, 0.1);
+}
+
+.result-panel-body {
+  padding: 6px 15px;
+}
+
+.result-panel-body a {
+  display: flex;
+  color: rgb(7, 67, 233);
+}
+.result-panel-body a:hover {
+  color: rgb(228, 16, 16);
+  text-decoration: none;
+}
+
+.mail-icon {
+  background-color: rgb(7, 67, 233);
+  border-radius: 8px;
+}
+
+.back-botton {
+  border: 2px solid rgb(7, 67, 233);
+  border-radius: 5px;
+  padding: 2px 15px;
+  margin-top: 10px;
+
+  text-decoration: none;
+
+  display: inline-block !important;
+}
+
+/* panel ด้านขวา */
+
+.code-panel {
+  border: 1px solid rgba(46, 76, 228, 0.2);
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: #1e1e1e;
+}
+
+.code-panel-body {
+  background-color: #1e1e1e;
+  min-height: 148px;
+}
+
+.code-list {
+  color: aliceblue;
+  padding: 20px 50px;
+}
+.code-list li {
+  padding: 0px 20px;
+}
+
+.tag {
+  color: rgb(240, 8, 8);
+}
+
+.attr {
+  color: rgb(11, 223, 11);
+}
+
+.value {
+  color: rgb(10, 179, 230);
+}
+
+/* image example */
+
+.result-panel-body-3g {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+
+  padding: 20px;
+  gap: 20px;
+  justify-items: center;
+}
+
+.figcaption {
+  font-size: 14px;
+  text-align: center;
+  margin-top: 12px;
+  font-weight: 500;
+}
+
+/* ========== right-content ==========*/
+.right-sidebar {
+  border: 1px solid rgb(0, 0, 0);
+  padding: 15px;
+  margin: 15px;
+}
+
+/*==========
+  Tip-Box
+==========*/
+.tip-box {
+  background-color: #f4f9ff;
+  border: 1px solid #dbeafe;
+  border-radius: 14px;
+  padding: 18px 28px;
+  margin: 18px 22px 20px ;
+  
+  display: grid;
+  align-items: center;
+  gap: 22px;
+  grid-template-columns: 90px 1fr 17px;
+  
+  box-shadow: 0 4px 12px rgba(46, 76, 228, 0.05);
+}
+
+.tip-icon-left .info-circle {
+  background-color: #3b6df6;
+  color: rgb(255, 255, 255);
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+  font-size: 40px;
+  font-family: serif;
+  font-weight: bold;
+}
+
+.tip-content {
+  flex: 1;
+}
+
+.tip-title {
+  color: #1e40af;
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.tip-text {
+  font-size: 14px;
+  color: #374151;
+  line-height: 1.6;
+}
+
+.t-red {
+  color: #dc2626;
+  font-family: monospace;
+  font-size: 15px;
+}
+
+.tip-icons-right {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.tip-icons-right .emoji {
+  font-size: 28px;
+  text-align: center;
+}
+
+/* hero */
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.5fr 0.8fr;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #ffffff, #dde7ff);
+  border-radius: 12px;
+  padding: 30px 40px;
+  box-shadow: 0 4px 15px rgba(46, 76, 228, 0.1);
+  border: 1px solid rgba(46, 76, 228, 0.1);
+  margin-bottom: 20px;
+}
+
+.hero-text h1 {
+  font-size: 36px;
+  color: rgba(3, 3, 3, 0.814);
+}
+.hero-text p {
+  font-size: 21px;
+  color: rgba(3, 3, 3, 0.691);
+  font-weight: 600;
+}
+
+.hero-photo img {
+  width: 300px;
+  height: 300px;
+  border: 3px solid rgba(234, 234, 234, 0.624);
+  border-radius: 20px;
+
+  /* object-fit: contain; */
+  /* object-fit: fill; */
+  object-fit: cover;
+
+  /*
+    object-fit: contain ➡️เห็นภาพครบ รักษาสัดส่วน (อาจมีขอบว่าง)
+    object-fit: fill ➡️ยืดภาพให้เต็มกล่อง ภาพอาจบิด (สัดส่วนเพี้ยน)
+    object-fit: cover ➡️ครอปภาพให้เต็มกล่อง รักษาสัดส่วน บางส่วนของภาพจะถูกตัดออก
+    */
+}
+
+/* link example */
+.card {
+  border: 1px solid blue;
+  padding: 15px;
+  margin: 15px;
+}
+
+/* image example */
+
+.result-panel-body-3g {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  padding: 20px;
+  gap: 15px;
+  align-items: end;
+}
+
+.result-panel-body-3g figure {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+figcaption {
+  font-size: 15px;
+  font-weight: 500;
+  color: rgba(3, 3, 3, 0.85);
+  text-align: center;
+}
+
+.result-panel-body-3g img {
+  max-width: 100%;
+  height: auto;
+
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* ========== Right Sidebar: Objective Card ========== */
+.right-sidebar {
+  border: none !important;
+}
+
+.objective-card {
+  background-color: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 12px rgba(93, 93, 93, 0.15);
+  border: 1px solid rgba(46, 76, 228, 0.1);
+}
+
+.objective-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: rgb(34, 75, 175);
+  margin-bottom: 20px;
+}
+
+.objective-header h3 {
+  font-size: 20px;
+}
+
+.objective-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.objective-list li {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  font-size: 14px;
+  color: rgba(3, 3, 3, 0.8);
+  line-height: 1.6;
+}
+
+.objective-list .number {
+  background-color: rgb(46, 76, 228);
+  color: white;
+  min-width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 600;
+  font-size: 13px;
+  margin-top: 2px;
+}
+
+/* ========== Right Sidebar ========== */
+.right-sidebar {
+  border: none !important;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* สไตล์พื้นฐานของกล่องด้านขวา */
+.sidebar-card {
+  background-color: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 15px rgba(46, 76, 228, 0.08);
+  border: 1px solid rgba(46, 76, 228, 0.1);
+}
+
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: rgb(34, 75, 175);
+  margin-bottom: 20px;
+}
+.sidebar-header h3 {
+  font-size: 20px;
+}
+
+/* ========== แท็กที่ใช้บ่อย ========== */
+.tag-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+}
+.tag-badge {
+  padding: 8px 6px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+}
+/* สีพื้นหลังและตัวอักษรของแต่ละแท็ก */
+.t-blue {
+  background-color: #e0e7ff;
+  color: #3730a3;
+}
+.t-cyan {
+  background-color: #cffafe;
+  color: #164e63;
+}
+.t-green {
+  background-color: #dcfce7;
+  color: #166534;
+}
+.t-orange {
+  background-color: #ffedd5;
+  color: #9a3412;
+}
+.t-purple {
+  background-color: #f3e8ff;
+  color: #6b21a8;
+}
+.t-pink {
+  background-color: #fce7f3;
+  color: #9d174d;
+}
+.t-mint {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+.t-yellow {
+  background-color: #fef08a;
+  color: #854d0e;
+}
+
+/* ========== กิจกรรมฝึกปฏิบัติ ========== */
+.activity-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.activity-list li {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  font-size: 14px;
+  color: rgba(3, 3, 3, 0.8);
+  line-height: 1.6;
+}
+.circle {
+  color: white;
+  min-width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 600;
+  font-size: 13px;
+  margin-top: 2px;
+}
+/* สีของตัวเลขวงกลม */
+.c-blue {
+  background-color: #3b82f6;
+}
+.c-green {
+  background-color: #22c55e;
+}
+.c-orange {
+  background-color: #f59e0b;
+}
+.c-purple {
+  background-color: #a855f7;
+}
+.c-pink {
+  background-color: #ec4899;
+}
+.c-teal {
+  background-color: #14b8a6;
+}
+
+/* ========== สิ่งที่ต้องส่ง ========== */
+.submit-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+.submit-icon {
+  font-size: 28px;
+  color: #1d4ed8;
+}
+.submit-text h3 {
+  color: #1e3a8a;
+  font-size: 18px;
+  margin-bottom: 4px;
+}
+.submit-text p {
+  font-size: 14px;
+  color: rgba(3, 3, 3, 0.75);
+  font-weight: 500;
+}
